@@ -1,0 +1,1 @@
+((Saccharomyces_cerevisiae,Drosophila_melanogaster)0.8450,(Danio_rerio,Xenopus_tropicalis)0.5080,Gallus_gallus,(Macaca_mulatta,(Pan_troglodytes,Homo_sapiens)0.7290)0.9730Bos_taurus,Mus_musculus);

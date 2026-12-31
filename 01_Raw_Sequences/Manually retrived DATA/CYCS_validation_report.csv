@@ -1,0 +1,41 @@
+Filename,Sequence_ID,Sequence_Length,Status,Message
+Chicken_CYCS.fasta,NP_001385227.1,105,PASS,Valid protein sequence
+chimpanzee_CYCS.fasta,NP_001065289.1,105,PASS,Valid protein sequence
+Cow_CYCS.fasta,KAO3529537.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_001385227.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_001065289.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,KAO3529537.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_001285984.1,108,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_061820.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,AEP27246.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,XP_028701782.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_001008176.1,105,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_012582.1,109,PASS,Valid protein sequence
+CYCS_all_species.fasta,NP_001002068.1,104,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Saccharomyces_cerevisiae,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Drosophila_melanogaster,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Danio_rerio,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Xenopus_tropicalis,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Pan_troglodytes,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Homo_sapiens,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Macaca_mulatta,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Gallus_gallus,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Bos_taurus,110,PASS,Valid protein sequence
+CYCS_species_aligned_named.fasta,Mus_musculus,110,PASS,Valid protein sequence
+CYCS_species_names.fasta,Gallus_gallus,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Pan_troglodytes,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Bos_taurus,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Drosophila_melanogaster,108,PASS,Valid protein sequence
+CYCS_species_names.fasta,Homo_sapiens,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Mus_musculus,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Macaca_mulatta,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Xenopus_tropicalis,105,PASS,Valid protein sequence
+CYCS_species_names.fasta,Saccharomyces_cerevisiae,109,PASS,Valid protein sequence
+CYCS_species_names.fasta,Danio_rerio,104,PASS,Valid protein sequence
+Fruit fly_CYCS.fasta,NP_001285984.1,108,PASS,Valid protein sequence
+Homo_sapiens_CYCS.fasta,NP_061820.1,105,PASS,Valid protein sequence
+Mouse_CYCS.fasta,AEP27246.1,105,PASS,Valid protein sequence
+Rhesus macaque_CYCS.fasta,XP_028701782.1,105,PASS,Valid protein sequence
+Xenopus_tropicalis_CYCS.fasta,NP_001008176.1,105,PASS,Valid protein sequence
+Yeast_CYCS.fasta,NP_012582.1,109,PASS,Valid protein sequence
+Zebrafish_CYCS.fasta,NP_001002068.1,104,PASS,Valid protein sequence
