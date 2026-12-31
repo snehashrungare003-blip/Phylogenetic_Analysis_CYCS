@@ -55,6 +55,12 @@ To compare cytochrome c protein sequences from 10 species and investigate their 
 - Dayhoff+I was identified as the best-fitting substitution model.
 - The reported estimated proportion of invariant sites was approximately 47.14%.
 - Maximum Likelihood phylogenetic reconstruction and 1,000 bootstrap replicates were performed.
+## Phylogenetic Tree
+
+![CYCS Bootstrap Consensus Tree](04_Images/CYCS_Bootstrap_Consensus_Tree.png)
+
+The tree was reconstructed using the Maximum Likelihood
+method with 1,000 bootstrap replicates in MEGA 12.
 
 ### Selected Bootstrap Support Values
 
