@@ -62,6 +62,10 @@ To compare cytochrome c protein sequences from 10 species and investigate their 
 The tree was reconstructed using the Maximum Likelihood
 method with 1,000 bootstrap replicates in MEGA 12.
 
+## Project Report
+
+[Download the complete CYCS Phylogenetic Analysis Report](05_Report/CYCS_Phylogenetic_Analysis_Report.docx)
+
 ### Selected Bootstrap Support Values
 
 | Grouping | Bootstrap Support |
@@ -141,4 +145,4 @@ The protein accession identifiers used in this analysis are available in the ori
 
 **Project Type:** Bioinformatics | Comparative Sequence Analysis | Molecular Evolution
 
-**Project Status:** Sequence analysis and phylogenetic reconstruction completed; portfolio documentation in progress.
+**Project Status:** Completed – sequence analysis, phylogenetic reconstruction and documentation.
